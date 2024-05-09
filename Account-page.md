@@ -12,7 +12,8 @@ there are a few constraints on the data when creating an account.
 * Second name needs to be a minimum 1 character long
 * phone number needs to be a minimum 1 character long
 
-# **Have an account?, login by entering your email and password on the login page**
+# **Have an account?**
+* Login by entering your email and password on the login page
 * You can navigate to login content by pressing **'Have an account?'** link next to the signup page
 * When logging in you can tick the **'Keep me logged in?'** toggle if you wish to stay logged in after app exit
 
