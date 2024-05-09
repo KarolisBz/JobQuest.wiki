@@ -4,7 +4,7 @@ You can do this by clicking "create account" near the login button, or press log
 You can create as many accounts as you wish as long as the emails are unique, but keep in mind
 there are a few constraints on the data when creating an account.
 
-**constraints:**
+# **constraints:**
 **->** Email must has atleast 7 characters in it including the special characters **'@'** and **'.com'** ect
 **->** Password must be atleast 6 characters long
 **->** Both password inut fields must match
@@ -12,7 +12,7 @@ there are a few constraints on the data when creating an account.
 **->** Second name needs to be a minimum 1 character long
 **->** phone number needs to be a minimum 1 character long
 
-**Have an account?, login by entering your email and password on the login page**
+# **Have an account?, login by entering your email and password on the login page**
 **->** You can navigate to login content by pressing **'Have an account?'** link next to the signup page
 **->** When logging in you can tick the **'Keep me logged in?'** toggle if you wish to stay logged in after app exit
 
