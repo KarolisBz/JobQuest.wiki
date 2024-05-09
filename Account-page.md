@@ -17,5 +17,6 @@ there are a few constraints on the data when creating an account.
 * When logging in you can tick the **'Keep me logged in?'** toggle if you wish to stay logged in after app exit
 
 # **I'm logged in, now what?**
-You are open to the job market!
-Every account has its own set of pending jobs, favorite jobs and archived jobs!
+* You are open to the job market!
+* Every account has its own set of pending jobs, favorite jobs and archived jobs!
+* When you log in, you will see notifaction icons on the side menu popup to show how many current items you have, This is unique per account!
