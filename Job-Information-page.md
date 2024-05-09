@@ -17,6 +17,11 @@
 # **How to apply**
 * If you have not already applied to the job, just click the apply button and the job will appear in your pending applications page
 
+# **Apply button not working**
+* Ionic has a glitch where the alert pop-up does not show up sometimes when navigating and reloading the app not on the root page,
+this should not be possible outside a mobile phone either way.
+* To fix this glitch simply reload the page, or reopen the application.
+
 # **How to favorite**
 * Find the heart icon near the application button
 * click the heart icon, it will become filled and show a notifcation if on a mobile device that you have added the job to favorites.
