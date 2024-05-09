@@ -1,0 +1,1 @@
+Labels are used to sort jobs into categories, but this feature is currently disabled as the job post service we are using does not provide enough information to enable this feature.
