@@ -1,5 +1,5 @@
 # **Overview**
-* This page can be accessed by clicking on a job post from any of the 3 pages (Job posts, Favorites and Archived)
+* This page can be accessed by clicking on a job post from any of the 4 pages (Job posts, Favorites, pending applications and Archived)
 * you can click the back button on the top right cornor to navigate back to one of the 3 pages you where in before
 
 # **Job Website**
