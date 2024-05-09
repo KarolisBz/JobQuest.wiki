@@ -20,7 +20,8 @@
 # **Apply button not working**
 * Ionic has a glitch where the alert pop-up does not show up sometimes when navigating and reloading the app not on the root page,
 this should not be possible outside a mobile phone either way.
-* To fix this glitch simply reload the page, or reopen the application.
+* our apply button is dependent on this popup functionality, hence why it may break the odd time.
+* To fix this glitch simply reload the page, or re-open the application.
 
 # **How to favorite**
 * Find the heart icon near the application button
