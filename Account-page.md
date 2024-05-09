@@ -7,7 +7,7 @@ there are a few constraints on the data when creating an account.
 # **constraints:**
 * Email must has atleast 7 characters in it including the special characters **'@'** and **'.com'** ect.. 
 * Password must be atleast 6 characters long
-* Both password inut fields must match
+* Both password input fields must match
 * First name needs to be a minimum 1 character long
 * Second name needs to be a minimum 1 character long
 * phone number needs to be a minimum 1 character long
