@@ -16,6 +16,6 @@ there are a few constraints on the data when creating an account.
 * You can navigate to login content by pressing **'Have an account?'** link next to the signup page
 * When logging in you can tick the **'Keep me logged in?'** toggle if you wish to stay logged in after app exit
 
-**I'm logged in, now what?**
+# **I'm logged in, now what?**
 You are open to the job market!
 Every account has its own set of pending jobs, favorite jobs and archived jobs!
