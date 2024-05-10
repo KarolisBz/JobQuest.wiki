@@ -1,1 +1,2 @@
 Forgot password is currently a veiw only feature for aesthetics and doesn't serve any other purpose.
+If you wish to recover a password you can dig in your browser files as they are stored on your devices hardware.
