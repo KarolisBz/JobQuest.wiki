@@ -1,0 +1,1 @@
+Forgot password is currently a veiw only feature for aesthetics and doesn't serve any other purpose.
